@@ -1,0 +1,7 @@
+# This project is a React/Node.js application (using Vite, TypeScript, and Tailwind CSS).
+# Dependencies are managed via package.json.
+# If you plan to add a Python component or backend later, you can add your Python dependencies here.
+# For example:
+# fastapi
+# pydantic
+# supabase
